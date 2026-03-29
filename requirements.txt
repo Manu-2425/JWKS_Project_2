@@ -1,0 +1,4 @@
+PyJWT
+cryptography
+pytest
+pytest-cov
